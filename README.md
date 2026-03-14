@@ -1,73 +1,73 @@
-# Welcome to your Lovable project
+# SyncBoard
 
-## Project info
+Live Website: https://sync-board-six.vercel.app/
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## About
 
-## How can I edit this code?
+SyncBoard is a web-based collaborative whiteboard platform designed to help teams brainstorm, plan ideas, and collaborate visually in real time. The application provides an infinite digital canvas where users can draw diagrams, organize ideas, and work together from anywhere.
 
-There are several ways of editing your application.
+The platform focuses on improving productivity and teamwork by allowing users to share ideas, create visual workflows, and collaborate efficiently through an interactive and intuitive interface. Collaborative whiteboard tools like SyncBoard enable teams to brainstorm, draw, and share ideas on a shared digital canvas from multiple devices. :contentReference[oaicite:0]{index=0}
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Features
 
-Changes made via Lovable will be committed automatically to this repo.
+- Collaborative digital whiteboard
+- Real-time drawing and brainstorming
+- Infinite canvas for idea organization
+- Clean and responsive user interface
+- Fast cloud deployment
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## Tech Stack
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Frontend
+- React
+- TypeScript
+- Tailwind CSS
 
-Follow these steps:
+Backend / Services
+- Supabase
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Deployment
+- Vercel
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Version Control
+- Git & GitHub
 
-# Step 3: Install the necessary dependencies.
-npm i
+---
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+## Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/your-username/syncboard.git
+```
+
+Go to the project folder
+
+```bash
+cd syncboard
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the development server
+
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Author
 
-**Use GitHub Codespaces**
+Pravin
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+GitHub: https://github.com/Pravinsaichiday
